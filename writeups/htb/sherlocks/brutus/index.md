@@ -4,7 +4,7 @@ title: Brutus
 permalink: /writeups/htb/sherlocks/brutus/
 ---
 
-# Brutus
+# Sherlock Name: Brutus
 <img src="images/Brutus_1.png" alt="Brutus Logo" width="250">
 
 
