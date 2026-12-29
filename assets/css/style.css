@@ -1,75 +1,40 @@
 
-/* GENERAL NAVBAR */
+/* =================================
+   BASE
+================================= */
 
-.navbar {
-    width: 100%;
-    background-color: #111827;
-    border-bottom: 1px solid #263449;
-}
+@import url("./base/reset.css");
+@import url("./base/variables.css");
+@import url("./base/typography.css");
 
-/* NAVBAR CONTAINER */
 
-.navbar-container {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 18px 25px;
+/* =================================
+   LAYOUTS
+================================= */
 
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
+@import url("./layouts/main-layout.css");
+@import url("./layouts/sidebar.css");
+@import url("./layouts/grid.css");
 
-/* LOGO */
 
-.navbar-logo {
-    color: #00ff9c;
-    font-size: 20px;
-    font-weight: bold;
-    text-decoration: none;
-    letter-spacing: 2px;
-}
+/* =================================
+   COMPONENTS
+================================= */
 
-/* LINKS */
+@import url("./components/navbar.css");
+@import url("./components/header.css");
+@import url("./components/footer.css");
+@import url("./components/buttons.css");
+@import url("./components/cards.css");
+@import url("./components/code-blocks.css");
 
-.navbar-links {
-    display: flex;
-    align-items: center;
-    gap: 25px;
 
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
+/* =================================
+   PAGES
+================================= */
 
-/* INDIVIDUAL LINKS */
-
-.navbar-links a {
-    color: #cbd5e1;
-    text-decoration: none;
-    font-size: 14px;
-
-    transition: color 0.3s ease;
-}
-
-/* HOVER EFFECT */
-
-.navbar-links a:hover {
-    color: #00ff9c;
-}
-
-/* RESPONSIVE */
-
-@media (max-width: 650px) {
-
-    .navbar-container {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .navbar-links {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
-
-}
+@import url("./pages/home.css");
+@import url("./pages/writeups.css");
+@import url("./pages/projects.css");
+@import url("./pages/notes.css");
+@import url("./pages/about.css");
