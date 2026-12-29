@@ -1,24 +1,25 @@
 .answer-box {
-    background-color: var(--color-background-answer-box);
-    border: 1px solid var(--color-border-answer-box);
-
+    background-color: #191725;
+    border: 1px solid #393149;
+    border-left: 3px solid #75638F;
 
     border-radius: var(--border-radius);
 
-    padding: 20px;
+    padding: 16px 20px;
     margin: 25px 0;
 
-    color: var(--color-text);
+    color: #D8D0E5;
 }
 
 .answer-label {
     display: block;
 
-    color: var(--color-accent);
+    color: #A99BBF;
 
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 2px;
+    font-family: var(--font-code);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1px;
 
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
