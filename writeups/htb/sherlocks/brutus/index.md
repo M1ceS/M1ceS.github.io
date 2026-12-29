@@ -5,7 +5,7 @@ permalink: /writeups/htb/sherlocks/brutus/
 ---
 
 # Sherlock Name: Brutus
-<img src="images/Brutus_1.png" alt="Brutus Logo" width="250">
+<img src="images/Brutus_1.png" alt="Brutus Logo" width="350">
 
 
 ## 1. Introduction
