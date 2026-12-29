@@ -17,3 +17,16 @@ p {
 code, pre {
     font-family: var(--font-code);
 }
+
+
+/* LINKS */
+
+a {
+    color: var(--color-text);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #ffffff;
+}
