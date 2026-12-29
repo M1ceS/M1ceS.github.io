@@ -1,6 +1,6 @@
 .answer-box {
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-primary);
+    background-color: var(--color-background-answer-box);
+    border: 1px solid var(--color-border-answer-box);
     border-left: 4px solid var(--color-primary);
 
     border-radius: var(--border-radius);
