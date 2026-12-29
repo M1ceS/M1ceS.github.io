@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: writeup
 title: Brutus
 permalink: /writeups/htb/sherlocks/brutus/
 ---
