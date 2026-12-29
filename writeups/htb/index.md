@@ -21,6 +21,6 @@ Easy:
 
 Very Easy:
 
-- [Sherlock 01]({{ '/writeups/htb/sherlocks/brutus/' | relative_url }})
+- [Brutus]({{ '/writeups/htb/sherlocks/brutus/' | relative_url }})
 
 Easy:
