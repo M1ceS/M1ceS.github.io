@@ -1,0 +1,49 @@
+
+.writeup-content h1 {
+    margin-bottom: 25px;
+}
+
+.writeup-content h2 {
+    margin-top: 40px;
+    margin-bottom: 18px;
+}
+
+.writeup-content h3 {
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+
+.writeup-content p {
+    margin-bottom: 18px;
+    line-height: 1.8;
+}
+
+/* LISTS */
+
+.writeup-content ul,
+.writeup-content ol {
+    margin: 15px 0 20px 25px;
+}
+
+.writeup-content li {
+    margin-bottom: 8px;
+    line-height: 1.7;
+}
+
+/* CODE BLOCKS */
+
+.writeup-content pre {
+    margin: 20px 0;
+    padding: 18px;
+    overflow-x: auto;
+    border-radius: var(--border-radius);
+}
+
+/* IMAGES */
+
+.writeup-content img {
+    display: block;
+    margin: 25px auto;
+    border-radius: var(--border-radius);
+}
