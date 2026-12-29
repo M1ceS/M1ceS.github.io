@@ -15,11 +15,16 @@
     justify-content: space-between;
 }
 
-.navbar-logo {
+.navbar-logo a {
     color: var(--color-text);
     font-size: 20px;
     font-weight: bold;
     letter-spacing: 2px;
+}
+
+.navbar-logo a:hover {
+    color: var(--color-primary);
+    transition: color 0.3s ease;
 }
 
 .navbar-links {
