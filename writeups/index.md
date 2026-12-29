@@ -15,4 +15,4 @@ and cybersecurity challenges.
 - [Hack The Box]({{ '/writeups/htb/' | relative_url }})
 
 
-# - [Other CTFs]({{ '/writeups/other/' | relative_url }})
+- [Other CTFs]({{ '/writeups/other/' | relative_url }})
