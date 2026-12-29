@@ -50,13 +50,11 @@ With this last capture, we can confirm that this IP was performing a brute-force
 
 <div class="answer-box">
 
-  <span class="answer-label">ANSWER</span>
+  <span class="answer-label">ANSWER TO TASK 1</span>
 
-  <code>#Task1 - Awnser:  **65.2.161.65**</code>
+  <code> IP: 65.2.161.65 </code>
 
 </div>
-
-#Task1 - Awnser:  **65.2.161.65**
 
 
 2: *The bruteforce attempts were successful and attacker gained access to an account on the server. What is the username of the account?*
