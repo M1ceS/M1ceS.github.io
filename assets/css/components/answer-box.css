@@ -1,0 +1,24 @@
+.answer-box {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-primary);
+    border-left: 4px solid var(--color-primary);
+
+    border-radius: var(--border-radius);
+
+    padding: 20px;
+    margin: 25px 0;
+
+    color: var(--color-text);
+}
+
+.answer-label {
+    display: block;
+
+    color: var(--color-accent);
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+}
