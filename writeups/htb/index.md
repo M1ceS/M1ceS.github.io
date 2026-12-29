@@ -15,4 +15,4 @@ My Hack The Box machine writeups.
 
 ## Sherlocks 
 
-- [Sherlock 01]({{ '/writeups/htb/sherlock-01/' | relative_url }})
+- [Sherlock 01]({{ '/writeups/htb/sherlocks/brutus/' | relative_url }})
