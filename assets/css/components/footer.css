@@ -1,6 +1,14 @@
-/* MAIN CONTAINER */
-
 .footer {
     margin: 0 auto;
     padding: 30px 25px;
+}
+
+.footer-container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: var(--spacing-medium);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
