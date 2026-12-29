@@ -1,0 +1,18 @@
+
+---
+layout: default
+title: Hack The Box
+permalink: /writeups/htb/
+---
+
+# Hack The Box Writeups
+
+My Hack The Box machine writeups.
+
+## Machines
+
+- [Machine 01]({{ '/writeups/htb/machine-01/' | relative_url }})
+
+## Sherlocks 
+
+- [Sherlock 01]({{ '/writeups/htb/sherlock-01/' | relative_url }})
