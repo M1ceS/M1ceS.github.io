@@ -12,7 +12,7 @@ permalink: /writeups/htb/sherlocks/brutus/
 
 ## 1. Introduction
 
-![Brutus Logo](images/Brutus_1.png|200)
+<img src="images/Brutus_1.png" alt="Brutus Logo" width="250">
 
 # Sherlock info:
 
