@@ -1,0 +1,19 @@
+
+title: "My Personal Website"
+description: "Cybersecurity, CTFs, Projects and Research"
+
+url: "https://M1ceS.github.io"
+baseurl: ""
+
+markdown: kramdown
+permalink: pretty
+
+plugins:
+  - jekyll-feed
+
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: default
