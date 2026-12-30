@@ -27,5 +27,4 @@ Add the technologies and tools you work with.
 
 ## Contact
 
-- GitHub: [Your GitHub](https://github.com/M1ceS)
-- Email: your-email@example.com
+- GitHub: [M1ceS](https://github.com/M1ceS)
