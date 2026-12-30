@@ -21,9 +21,14 @@ Write something about yourself here.
 - Programming
 - Ethical Hacking
 
-## Technologies
+## Technologies 
 
 Add the technologies and tools you work with.
+
+- Python
+- Bash
+- Cybersecurity tools (Nmap, Burp Suite, etc ...)
+
 
 ## Contact
 
